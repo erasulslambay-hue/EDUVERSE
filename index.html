@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUVERSE — Smart Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo">
+        <span class="logo-icon">E</span>
+        EDUVERSE<span class="dot">.</span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="#home">Главная</a>
+        <a href="#courses">Курсы</a>
+        <a href="#ai">AI помощник</a>
+        <a href="#tests">Тесты</a>
+    </nav>
+
+    <a href="#dashboard" class="nav-button">Мой кабинет ↗</a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <div class="hero-label">
+            <span class="online-dot"></span>
+            ПЛАТФОРМА НОВОГО ПОКОЛЕНИЯ
+        </div>
+
+        <h1>
+            Твоё будущее<br>
+            начинается с<br>
+            <span>новых знаний.</span>
+        </h1>
+
+        <p>
+            Изучай технологии, развивай навыки и достигай
+            новых высот вместе с EDUVERSE.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#courses" class="primary-btn">
+                Начать обучение →
+            </a>
+            <a href="#dashboard" class="secondary-btn">
+                Мой прогресс
+            </a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>12+</strong>
+                <small>Онлайн курсов</small>
+            </div>
+            <div>
+                <strong>500+</strong>
+                <small>Студентов</small>
+            </div>
+            <div>
+                <strong>24/7</strong>
+                <small>Доступ к знаниям</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="glow"></div>
+
+        <div class="floating-card card-top">
+            <span></span>
+            <div>
+                <b>Твой прогресс</b>
+                <small>Обучение продолжается</small>
+            </div>
+        </div>
+
+        <div class="main-visual-card">
+            <div class="visual-symbol"></div>
+            <span class="visual-small">SMART LEARNING</span>
+            <h2>LEARN.<br>CREATE.<br><span>SUCCEED.</span></h2>
+            <div class="visual-line"></div>
+            <p>Knowledge is your superpower.</p>
+        </div>
+
+        <div class="floating-card card-bottom">
+            <span></span>
+            <div>
+                <b>Новый уровень!</b>
+                <small>Продолжай развиваться</small>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- COURSES -->
+<section class="section" id="courses">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">ТВОЙ ПУТЬ К УСПЕХУ</span>
+            <h2>Популярные курсы<span>.</span></h2>
+            <p>Выбирай направление и открывай новые возможности.</p>
+        </div>
+
+        <span class="course-count">04 НАПРАВЛЕНИЯ</span>
+    </div>
+
+    <div class="filter-buttons">
+        <button class="filter active" data-filter="all">Все курсы</button>
+        <button class="filter" data-filter="web">Программирование</button>
+        <button class="filter" data-filter="design">Дизайн</button>
+        <button class="filter" data-filter="ai">AI технологии</button>
+    </div>
+
+    <div class="course-grid">
+
+        <article class="course-card" data-category="web">
+            <div class="course-image image-web">
+                <span>01 / DEVELOPMENT</span>
+                <div class="course-emoji">&lt;/&gt;</div>
+            </div>
+            <div class="course-info">
+                <div class="course-meta">
+                    <span>НАЧАЛЬНЫЙ УРОВЕНЬ</span>
+                    <span>12 уроков</span>
+                </div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS и JavaScript. Создавай современные сайты.</p>
+                <div class="course-footer">
+                    <span>Бесплатно</span>
+                    <button onclick="startCourse('Web Development')">Изучать ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="course-card" data-category="ai">
+            <div class="course-image image-ai">
+                <span>02 / ARTIFICIAL INTELLIGENCE</span>
+                <div class="course-emoji"></div>
+            </div>
+            <div class="course-info">
+                <div class="course-meta">
+                    <span>СРЕДНИЙ УРОВЕНЬ</span>
+                    <span>10 уроков</span>
+                </div>
+                <h3>Artificial Intelligence</h3>
+                <p>Изучи искусственный интеллект и цифровые технологии.</p>
+                <div class="course-footer">
+                    <span>Бесплатно</span>
+                    <button onclick="startCourse('Artificial Intelligence')">Изучать ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="course-card" data-category="design">
+            <div class="course-image image-design">
+                <span>03 / CREATIVE DESIGN</span>
+                <div class="course-emoji"></div>
+            </div>
+            <div class="course-info">
+                <div class="course-meta">
+                    <span>НАЧАЛЬНЫЙ УРОВЕНЬ</span>
+                    <span>9 уроков</span>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Изучай Figma и создавай красивые интерфейсы.</p>
+                <div class="course-footer">
+                    <span>Бесплатно</span>
+                    <button onclick="startCourse('UI/UX Design')">Изучать ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="course-card" data-category="web">
+            <div class="course-image image-data">
+                <span>04 / DATABASE</span>
+                <div class="course-emoji"></div>
+            </div>
+            <div class="course-info">
+                <div class="course-meta">
+                    <span>СРЕДНИЙ УРОВЕНЬ</span>
+                    <span>8 уроков</span>
+                </div>
+                <h3>Database & SQL</h3>
+                <p>Работа с базами данных и языком SQL.</p>
+                <div class="course-footer">
+                    <span>Бесплатно</span>
+                    <button onclick="startCourse('Database & SQL')">Изучать ↗</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- AI -->
+<section class="ai-section" id="ai">
+    <div class="ai-content">
+        <span class="eyebrow">NEXT GENERATION EDUCATION</span>
+        <h2>Умное обучение<br>с помощью <span>AI.</span></h2>
+        <p>
+            Наш демонстрационный AI-помощник поможет получить
+            краткое объяснение учебных понятий.
+        </p>
+
+        <div class="ai-box">
+            <div class="ai-header">
+                <span class="ai-avatar"></span>
+                <div>
+                    <b>EDU AI Assistant</b>
+                    <small>Учебный помощник</small>
+                </div>
+                <span class="ai-status">DEMO</span>
+            </div>
+
+            <div id="ai-answer" class="ai-answer">
+                Привет! Я EDU AI. Напиши учебную тему,
+                и я покажу краткое объяснение.
+            </div>
+
+            <div class="ai-input">
+                <input id="ai-question"
+                    type="text"
+                    placeholder="Например: Что такое HTML?">
+                <button onclick="askAI()"></button>
+            </div>
+
+            <small class="demo-note">
+                Демонстрационная версия, без подключения внешней AI-модели.
+            </small>
+        </div>
+    </div>
+
+    <div class="ai-decoration">
+        <div class="ai-orbit orbit-one"></div>
+        <div class="ai-orbit orbit-two"></div>
+        <div class="ai-core"></div>
+        <div class="ai-caption">ARTIFICIAL INTELLIGENCE</div>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section class="section quiz-section" id="tests">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">ПРОВЕРЬ СЕБЯ</span>
+            <h2>Knowledge Test<span>.</span></h2>
+            <p>Пройди тест и узнай свой уровень знаний.</p>
+        </div>
+    </div>
+
+    <div class="quiz-card">
+        <div class="quiz-top">
+            <span id="quiz-course-name">WEB DEVELOPMENT QUIZ</span>
+            <span id="quiz-number">01 / 05</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="quiz-bar"></div>
+        </div>
+
+        <h3 id="quiz-question">Что означает HTML?</h3>
+
+        <div id="quiz-answers" class="quiz-answers"></div>
+
+        <div class="quiz-bottom">
+            <span id="quiz-feedback">Выбери один правильный ответ</span>
+            <button id="next-question" onclick="nextQuestion()" disabled>
+                Далее →
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section class="section dashboard-section" id="dashboard">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">PERSONAL SPACE</span>
+            <h2>Мой прогресс<span>.</span></h2>
+            <p>Твои результаты и достижения в одном месте.</p>
+        </div>
+        <span class="student-badge"> STUDENT</span>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="stat-card">
+            <span></span>
+            <h3 id="started-count">0</h3>
+            <p>Начатые курсы</p>
+        </div>
+
+        <div class="stat-card">
+            <span></span>
+            <h3 id="lessons-count">0</h3>
+            <p>Завершённые уроки</p>
+        </div>
+
+        <div class="stat-card">
+            <span></span>
+            <h3 id="score-count">0%</h3>
+            <p>Результат теста</p>
+        </div>
+    </div>
+
+    <div class="learning-card">
+        <div class="learning-title">
+            <div>
+                <h3>Твой учебный путь</h3>
+                <p>Выполняй уроки и увеличивай прогресс.</p>
+            </div>
+            <strong id="progress-percent">0%</strong>
+        </div>
+
+        <div class="progress-track">
+            <div id="learning-bar"></div>
+        </div>
+
+        <div class="learning-bottom">
+            <span id="lesson-description">0 из 12 уроков завершено</span>
+            <button onclick="completeLesson()">Завершить урок +</button>
+        </div>
+    </div>
+
+    <!-- PERSONAL ACCOUNT -->
+    <div class="account-wrapper">
+
+        <div class="account-heading">
+            <span class="eyebrow">YOUR PERSONAL ACCOUNT</span>
+            <h3>Личный кабинет EDUVERSE</h3>
+            <p>Твои результаты, достижения и сертификаты.</p>
+        </div>
+
+        <iframe
+            src="php/profile.php"
+            class="account-frame"
+            title="Личный кабинет EDUVERSE">
+        </iframe>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#home" class="logo">
+        EDUVERSE<span class="dot">.</span>
+    </a>
+    <p>Учись сегодня. Создавай завтра.</p>
+    <span>© 2026 EDUVERSE — SMART LEARNING PLATFORM</span>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
